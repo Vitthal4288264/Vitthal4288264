@@ -1,7 +1,7 @@
 <!-- Banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Srisha%20Vitthal&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Java%20%26%20Spring%20Boot%20Developer&descSize=22&descAlignY=60&animation=fadeIn" width="100%" alt="banner"/>
+<img src="./assets/banner.svg" width="100%" alt="banner"/>
 
 <a href="https://github.com/Vitthal4288264">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi+there!+%F0%9F%91%8B+I'm+Srisha;Java+%26+Spring+Boot+Developer;I+build+clean%2C+scalable+backends;Always+learning%2C+always+shipping" alt="Typing SVG" />
@@ -110,7 +110,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="footer"/>
+<img src="./assets/footer.svg" width="100%" alt="footer"/>
 
 ⭐ *If you like something you see here, drop a star on it!*
 
