@@ -21,7 +21,7 @@
 - 🔭 Building backend services and APIs with **Java** and **Spring Boot**
 - 🌱 Exploring microservices, cloud-native design and clean architecture
 - 🛠️ Sharing example projects and tutorials in my repositories
-- 📍 Based in Berlin
+- 📍 Based in Bangalore, India
 - 💬 Ask me about Spring Boot, REST APIs and Java tooling
 
 ---
@@ -67,7 +67,7 @@
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Vitthal4288264&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="trophies"/>
+<img src="https://raw.githubusercontent.com/Vitthal4288264/Vitthal4288264/output/trophies.svg" alt="trophies" width="100%"/>
 
 </div>
 
@@ -98,7 +98,11 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Vitthal4288264&theme=tokyo-night&hide_border=true&area=true" alt="activity graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vitthal4288264/Vitthal4288264/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vitthal4288264/Vitthal4288264/output/github-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/Vitthal4288264/Vitthal4288264/output/github-snake-dark.svg" alt="contribution graph" width="100%"/>
+</picture>
 
 </div>
 
